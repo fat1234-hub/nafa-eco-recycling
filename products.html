@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Products - Nafa Eco Recycling</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .products-container {max-width: 1000px; margin: 3rem auto; display: flex; flex-wrap: wrap; gap: 2.5rem; justify-content: center;}
+        .product-card {background: #fff; border-radius: 16px; box-shadow: 0 4px 24px rgba(56,142,60,0.10); padding: 1.5rem; width: 300px; text-align: center; display: flex; flex-direction: column; align-items: center;}
+        .product-card img {max-width: 220px; width: 100%; border-radius: 12px; margin-bottom: 1rem; box-shadow: 0 2px 12px rgba(33,150,243,0.10);}
+        .product-title {font-size: 1.3rem; font-weight: bold; color: #388e3c; margin-bottom: 0.5rem; font-family: 'Cairo', 'Montserrat', Arial, sans-serif;}
+        .product-desc {font-size: 1rem; color: #607d8b; margin-bottom: 1.2rem;}
+        .buy-btn {background: linear-gradient(90deg, #388e3c 60%, #81c784 100%); color: #fff; border: none; border-radius: 8px; padding: 0.7rem 2rem; font-size: 1.1rem; font-weight: bold; cursor: pointer; transition: background 0.2s;}
+        .buy-btn:hover {background: linear-gradient(90deg, #81c784 60%, #388e3c 100%);}
+        .popup {display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(40,62,81,0.25); z-index:9999; align-items:center; justify-content:center;}
+        .popup-content {background:#fff; border-radius:16px; box-shadow:0 4px 24px rgba(56,142,60,0.15); padding:2rem 2.5rem; text-align:center; font-size:1.2rem; color:#388e3c;}
+        .close-btn {margin-top:1.2rem; background:#388e3c; color:#fff; border:none; border-radius:8px; padding:0.5rem 1.5rem; font-size:1rem; cursor:pointer;}
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="site-title">Our Products</h1>
+    </header>
+    <main>
+        <div class="products-container">
+            <div class="product-card">
+                <img src="images 10.jpeg" alt="Cartoon Recycled Vases">
+                <div class="product-title">Cartoon-Style Recycled Vases</div>
+                <div class="product-desc">Charming vases crafted from recycled plastic water bottles, featuring playful cartoon designs that bring joy to any space. Perfect for kids’ rooms or creative decor. Eco-friendly and fun!</div>
+                <div class="product-price">$3</div>
+                <button class="buy-btn" onclick="showPopup()">Buy</button>
+            </div>
+            <div class="product-card">
+                <img src="images 11.jpeg" alt="Eco-Friendly Tire Chairs">
+                <div class="product-title">Eco-Friendly Tire Chairs</div>
+                <div class="product-desc">Colorful chairs made from upcycled car tires, designed for outdoor adventures and picnics. Their vibrant look and sturdy build make them the perfect choice for eco-conscious families and gatherings.</div>
+                <div class="product-price">$12</div>
+                <button class="buy-btn" onclick="showPopup()">Buy</button>
+            </div>
+            <div class="product-card">
+                <img src="images 12.jpeg" alt="Decorative Recycled Water Bottle">
+                <div class="product-title">Decorative Recycled Water Bottle</div>
+                <div class="product-desc">A beautifully decorated recycled water bottle, ideal for children. Its cheerful design encourages kids to reuse and care for their bottle, promoting sustainability and creativity in everyday life.</div>
+                <div class="product-price">$2</div>
+                <button class="buy-btn" onclick="showPopup()">Buy</button>
+            </div>
+        </div>
+        <div class="popup" id="popup">
+            <div class="popup-content">
+                Thank you for your purchase!<br>Part of this amount will go to environmental protection associations.<br>
+                <button class="close-btn" onclick="hidePopup()">Close</button>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 Nafa Eco Recycling. All rights reserved.</p>
+        <span class="programmer-credit">fatima zahra teach</span>
+    </footer>
+    <script>
+        function showPopup() {
+            document.getElementById('popup').style.display = 'flex';
+        }
+        function hidePopup() {
+            document.getElementById('popup').style.display = 'none';
+        }
+    </script>
+</body>
+</html>

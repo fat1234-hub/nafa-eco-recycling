@@ -1,0 +1,162 @@
+/* زر Next في الصفحة الأولى */
+.next-btn {
+	display: inline-block;
+	background: linear-gradient(90deg, #388e3c 60%, #81c784 100%);
+	color: #fff;
+	font-family: 'Cairo', 'Montserrat', Arial, sans-serif;
+	font-size: 1.3rem;
+	font-weight: bold;
+	padding: 0.8rem 2.5rem;
+	border: none;
+	border-radius: 12px;
+	box-shadow: 0 2px 12px rgba(56,142,60,0.10);
+	text-decoration: none;
+	transition: background 0.2s, transform 0.2s;
+	margin: 1rem auto;
+}
+.next-btn:hover {
+	background: linear-gradient(90deg, #81c784 60%, #388e3c 100%);
+	color: #fff;
+	transform: scale(1.07);
+}
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@700&family=Montserrat:wght@400;700&display=swap');
+body {
+	font-family: 'Cairo', 'Montserrat', Arial, sans-serif;
+	background: linear-gradient(135deg, #e8f5e9 0%, #b3e5fc 100%);
+	margin: 0;
+	color: #222;
+	min-height: 100vh;
+}
+header {
+	background: #388e3c;
+	color: #fff;
+	padding: 1.5rem 0 1rem 0;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+	text-align: center;
+	border-bottom-left-radius: 32px;
+	border-bottom-right-radius: 32px;
+}
+.site-title {
+	margin: 0 0 0.5rem 0;
+	font-size: 2.2rem;
+	letter-spacing: 2px;
+	font-family: 'Cairo', 'Montserrat', Arial, sans-serif;
+	font-weight: 700;
+	display: inline-block;
+	vertical-align: middle;
+	color: #fff;
+	text-shadow: none;
+}
+.logo-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 0.5rem;
+	margin-bottom: 1rem;
+}
+.decor-header {
+	width: 100%;
+	text-align: center;
+	margin-bottom: 0.5rem;
+}
+.decor-top {
+	max-width: 180px;
+	width: 40%;
+	margin: 0 auto;
+	border-radius: 24px;
+	box-shadow: 0 2px 16px rgba(33,150,243,0.10);
+	object-fit: cover;
+}
+.logo {
+	width: 90px;
+	height: 90px;
+	object-fit: contain;
+	border-radius: 50%;
+	box-shadow: 0 2px 12px rgba(56,142,60,0.15);
+	background: #fff;
+	margin-bottom: 0.5rem;
+}
+nav ul {
+	list-style: none;
+	padding: 0;
+	margin: 1rem 0 0 0;
+	display: flex;
+	justify-content: center;
+	gap: 2rem;
+}
+nav a {
+	color: #fff;
+	text-decoration: none;
+	font-weight: bold;
+	transition: color 0.2s;
+}
+nav a:hover {
+	color: #b3e5fc;
+}
+main {
+	max-width: 900px;
+	margin: 2rem auto;
+	background: #fff;
+	border-radius: 12px;
+	box-shadow: 0 4px 24px rgba(56,142,60,0.08);
+	padding: 2rem;
+	min-height: 60vh;
+}
+.transform-images {
+	text-align: center;
+	margin: 2.5rem 0 1.5rem 0;
+}
+.transform-step {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 2rem;
+}
+.transform-img {
+	max-width: 180px;
+	width: 40%;
+	border-radius: 18px;
+	box-shadow: 0 2px 16px rgba(33,150,243,0.10);
+	object-fit: cover;
+	transition: box-shadow 0.3s;
+}
+.transform-img:hover {
+	box-shadow: 0 4px 32px rgba(56,142,60,0.18);
+}
+.arrow {
+	font-size: 2.5rem;
+	color: #388e3c;
+	font-weight: bold;
+	margin: 0 1rem;
+	vertical-align: middle;
+}
+.transform-caption {
+	margin-top: 1rem;
+	font-size: 1.1rem;
+	color: #607d8b;
+	font-family: 'Montserrat', Arial, sans-serif;
+}
+h2 {
+	color: #388e3c;
+	margin-top: 0;
+}
+footer {
+	background: linear-gradient(90deg, #263238 60%, #607d8b 100%);
+	color: #fff;
+	text-align: center;
+	padding: 1rem 0;
+	margin-top: 2rem;
+	font-size: 1rem;
+	border-top-left-radius: 24px;
+	border-top-right-radius: 24px;
+	position: relative;
+}
+.programmer-credit {
+	display: block;
+	margin-top: 0.7rem;
+	font-size: 1.05rem;
+	color: #b3e5fc;
+	font-family: 'Cairo', 'Montserrat', Arial, sans-serif;
+	font-weight: 700;
+	letter-spacing: 1px;
+}
